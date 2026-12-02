@@ -1,23 +1,36 @@
 {
   "name": "batatascript",
-  "version": "0.0.1",
-  "description": "Amazing compiler that turns javascript code into javascript code",
-  "main": "index.js",
+  "version": "0.1.0",
+  "description": "Compilador que só faz eval: você planta JavaScript e colhe JavaScript 🥔 => 🍟",
+  "main": "src/index.js",
+  "bin": {
+    "batatascript": "bin/batatascript.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/anabastos/batatascript.git"
   },
-  "keyword": [
+  "keywords": [
     "compiler",
-    "batata"
+    "eval",
+    "batata",
+    "potato"
   ],
   "author": "AnaBastos",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/anabastos/batatascript/issues"
   },
-  "homepage": "https://github.com/anabastos/batatascript#readme",
-  "dependencies": {
-    "math-tau": "^1.0.0"
-  }
+  "homepage": "https://github.com/anabastos/batatascript#readme"
 }
