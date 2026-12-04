@@ -1,0 +1,5 @@
+/* Uma colheita rápida: batatascript hello.btts */
+console.log('Hello World 🍟');
+
+const sacola = ['batata', 'batata', 'batata'];
+console.log(`na sacola: ${sacola.length} batatas`);
